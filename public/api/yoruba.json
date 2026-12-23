@@ -1,7 +1,93 @@
 [
-  { "id": "olodumare", "name": "Olodumare", "culture": "Yoruba", "type": "deity", "summary": "The Supreme Being, source of existence, above the Orisha.", "tags": ["creation", "sky"], "sources": ["E. Bolaji Idowu, Olodumare: God in Yoruba Belief (1962)"] },
-  { "id": "ogun", "name": "Ogun", "culture": "Yoruba", "type": "deity", "summary": "Orisha of iron, toolmaking and war, honored by those who work with metal.", "tags": ["iron", "war"], "sources": ["William Bascom, The Yoruba of Southwestern Nigeria (1969)"] },
-  { "id": "oshun", "name": "Oshun", "culture": "Yoruba", "type": "deity", "summary": "Orisha of the Osun River, associated with love, fertility and healing.", "tags": ["water", "love", "healing"], "sources": ["William Bascom, The Yoruba of Southwestern Nigeria (1969)"] },
-  { "id": "shango", "name": "Shango", "culture": "Yoruba", "type": "deity", "summary": "Orisha of thunder and lightning, traditionally also remembered as a king of Oyo.", "tags": ["thunder", "kingship"], "sources": ["William Bascom, The Yoruba of Southwestern Nigeria (1969)"] },
-  { "id": "creation-of-land", "name": "The Creation of Land", "culture": "Yoruba", "type": "story", "summary": "Earth is spread over the primeval waters and a bird scatters it to form land at Ile-Ife. Tellings differ on whether Obatala or Oduduwa does the work.", "tags": ["creation", "water", "bird"], "sources": ["Harold Courlander, Tales of Yoruba Gods and Heroes (1973)"] }
+  {
+    "id": "olodumare",
+    "name": "Olodumare",
+    "tags": [
+      "creation",
+      "sky"
+    ],
+    "type": "deity",
+    "culture": "Yoruba",
+    "sources": [
+      "E. Bolaji Idowu, Olodumare: God in Yoruba Belief (1962)"
+    ],
+    "summary": "The Supreme Being, source of existence, above the Orisha.",
+    "description": "Olodumare is understood as the source of life and destiny. Worship is commonly directed through the Orisha, who act in particular areas of the world. Another widely used name is Olorun, meaning owner of the sky or heaven."
+  },
+  {
+    "id": "ogun",
+    "name": "Ogun",
+    "tags": [
+      "iron",
+      "war"
+    ],
+    "type": "deity",
+    "culture": "Yoruba",
+    "sources": [
+      "William Bascom, The Yoruba of Southwestern Nigeria (1969)"
+    ],
+    "summary": "Orisha of iron, toolmaking and war, honored by those who work with metal.",
+    "description": "Ogun is honoured as the one who clears paths, using iron tools. Hunters, blacksmiths and drivers are among those who look to him. He is associated with both creation and destruction, and with keeping oaths."
+  },
+  {
+    "id": "oshun",
+    "name": "Oshun",
+    "tags": [
+      "water",
+      "love",
+      "healing"
+    ],
+    "type": "deity",
+    "culture": "Yoruba",
+    "sources": [
+      "William Bascom, The Yoruba of Southwestern Nigeria (1969)"
+    ],
+    "summary": "Orisha of the Osun River, associated with love, fertility and healing.",
+    "description": "Oshun is linked with sweetness, beauty, wealth and fertility. The sacred grove beside the river in Osogbo is a UNESCO World Heritage Site, and an annual festival honours her there. Her worship also continues in diaspora traditions in Cuba and Brazil."
+  },
+  {
+    "id": "shango",
+    "name": "Shango",
+    "tags": [
+      "thunder",
+      "kingship"
+    ],
+    "type": "deity",
+    "culture": "Yoruba",
+    "sources": [
+      "William Bascom, The Yoruba of Southwestern Nigeria (1969)"
+    ],
+    "summary": "Orisha of thunder and lightning, traditionally also remembered as a king of Oyo.",
+    "description": "Shango is remembered for power, justice and a fiery temper. His emblem is the double axe, and drumming and dance are central to his worship. His traditions travelled with the diaspora, where he is known by names such as Changó and Xangô."
+  },
+  {
+    "id": "creation-of-land",
+    "name": "The Creation of Land",
+    "tags": [
+      "creation",
+      "water",
+      "bird"
+    ],
+    "type": "story",
+    "culture": "Yoruba",
+    "sources": [
+      "Harold Courlander, Tales of Yoruba Gods and Heroes (1973)"
+    ],
+    "summary": "Earth is spread over the primeval waters and a bird scatters it to form land at Ile-Ife. Tellings differ on whether Obatala or Oduduwa does the work.",
+    "description": "In the beginning there is only water. A being sent from the sky brings earth and a bird, often a five-toed hen, which scratches the soil outward until there is dry land. Ile-Ife is honoured as the place where this began."
+  },
+  {
+    "id": "opon-ifa",
+    "name": "Opon Ifa",
+    "tags": [
+      "wisdom"
+    ],
+    "type": "artifact",
+    "culture": "Yoruba",
+    "sources": [
+      "William Bascom, Ifa Divination (1969)"
+    ],
+    "summary": "The carved tray used in Ifa divination.",
+    "description": "A diviner, called a babalawo, marks signs in powder on the tray while consulting Ifa. The signs lead to verses that offer guidance. The face often carved on the rim is commonly identified with Eshu."
+  }
 ]

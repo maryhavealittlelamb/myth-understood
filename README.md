@@ -2,7 +2,7 @@
 
 An open mythology encyclopedia: a web app to read it and a JSON API to share it.
 
-Current collections: Egyptian, Aztec, Celtic (Irish and Welsh), Hindu and Yoruba.
+Current collections: Egyptian, Aztec, Celtic (Irish and Welsh), Hindu, Yoruba, Philippine, Greek, Norse and Japanese.
 
 ## Run it
 
@@ -34,7 +34,7 @@ Read-only JSON, served with the site:
 
 - More entries per mythology
 - Page-level citations
-- More mythologies, including Philippine
+- More mythologies
 - Installable app (PWA)
 
 ## License

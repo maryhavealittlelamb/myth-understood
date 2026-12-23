@@ -1,7 +1,101 @@
 [
-  { "id": "egyptian", "name": "Egyptian", "region": "Egypt", "overview": "Traditions of ancient Egypt, concerned with the sun's daily journey, kingship, order and the afterlife." },
-  { "id": "aztec", "name": "Aztec", "region": "Central Mexico", "overview": "Traditions of the Nahuatl-speaking Mexica and their neighbors, including cycles of creation and destruction." },
-  { "id": "celtic", "name": "Celtic", "region": "Ireland and Wales", "overview": "A family of related traditions rather than one mythology. These entries are Irish or Welsh and are labeled as such." },
-  { "id": "hindu", "name": "Hindu", "region": "South Asia", "overview": "Sacred narratives of a living religion, told in many forms across texts, regions and communities." },
-  { "id": "yoruba", "name": "Yoruba", "region": "West Africa", "overview": "Living traditions of the Yoruba people and their diaspora, including the Orisha." }
+  {
+    "id": "egyptian",
+    "name": "Egyptian",
+    "region": "Egypt",
+    "overview": "Traditions of ancient Egypt, concerned with the sun's daily journey, kingship, order and the afterlife.",
+    "color": "#b7791f",
+    "location": [
+      31,
+      26
+    ]
+  },
+  {
+    "id": "aztec",
+    "name": "Aztec",
+    "region": "Central Mexico",
+    "overview": "Traditions of the Nahuatl-speaking Mexica and their neighbors, including cycles of creation and destruction.",
+    "color": "#0f8a7a",
+    "location": [
+      -99,
+      19.4
+    ]
+  },
+  {
+    "id": "celtic",
+    "name": "Celtic",
+    "region": "Ireland and Wales",
+    "overview": "A family of related traditions rather than one mythology. These entries are Irish or Welsh and are labeled as such.",
+    "color": "#3f8a3a",
+    "location": [
+      -7,
+      53
+    ]
+  },
+  {
+    "id": "hindu",
+    "name": "Hindu",
+    "region": "South Asia",
+    "overview": "Sacred narratives of a living religion, told in many forms across texts, regions and communities.",
+    "color": "#c2456b",
+    "location": [
+      79,
+      22
+    ]
+  },
+  {
+    "id": "yoruba",
+    "name": "Yoruba",
+    "region": "West Africa",
+    "overview": "Living traditions of the Yoruba people and their diaspora, including the Orisha.",
+    "color": "#4a63c8",
+    "location": [
+      4.5,
+      7.5
+    ]
+  },
+  {
+    "id": "philippine",
+    "name": "Philippine",
+    "region": "Philippines",
+    "overview": "Narratives from the many peoples of the Philippines. Each entry names the group or region where possible.",
+    "color": "#a8432a",
+    "location": [
+      121,
+      13
+    ]
+  },
+  {
+    "id": "greek",
+    "name": "Greek",
+    "region": "Greece",
+    "overview": "Stories of ancient Greece, preserved in poetry, drama and art.",
+    "color": "#2f6690",
+    "location": [
+      22,
+      39
+    ]
+  },
+  {
+    "id": "norse",
+    "name": "Norse",
+    "region": "Scandinavia",
+    "overview": "Narratives of the Norse world, known largely from Icelandic texts written after conversion to Christianity.",
+    "color": "#54697a",
+    "location": [
+      10,
+      62
+    ]
+  },
+  {
+    "id": "japanese",
+    "name": "Japanese",
+    "region": "Japan",
+    "overview": "Narratives of Japan, including kami honoured in Shinto and beings from folklore.",
+    "color": "#8c3b5e",
+    "location": [
+      138,
+      36
+    ]
+  }
 ]

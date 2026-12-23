@@ -1,0 +1,91 @@
+[
+  {
+    "id": "bathala",
+    "name": "Bathala",
+    "tags": [
+      "creation",
+      "sky"
+    ],
+    "type": "deity",
+    "culture": "Tagalog",
+    "sources": [
+      "Damiana L. Eugenio, Philippine Folk Literature: The Myths (1993)"
+    ],
+    "summary": "The supreme deity in early Tagalog belief.",
+    "description": "Spanish-era accounts record Bathala as the creator and highest being of the Tagalogs. Offerings and prayers were often made through ancestors and lesser spirits."
+  },
+  {
+    "id": "magbabaya",
+    "name": "Magbabaya",
+    "tags": [
+      "creation"
+    ],
+    "type": "deity",
+    "culture": "Bukidnon",
+    "sources": [
+      "Damiana L. Eugenio, Philippine Folk Literature: The Myths (1993)"
+    ],
+    "summary": "The great creator in Bukidnon belief.",
+    "description": "Among the Bukidnon of Mindanao, Magbabaya is revered as a supreme power. The name is also used in prayer and ritual, and remains meaningful to communities today."
+  },
+  {
+    "id": "minokawa",
+    "name": "Minokawa",
+    "tags": [
+      "moon",
+      "bird"
+    ],
+    "type": "creature",
+    "culture": "Bagobo",
+    "sources": [
+      "Damiana L. Eugenio, Philippine Folk Literature: The Myths (1993)"
+    ],
+    "summary": "A giant bird said to swallow the moon.",
+    "description": "The Bagobo told of an enormous bird that causes eclipses by swallowing the moon or sun. People made loud noise so that it would open its mouth and release the light."
+  },
+  {
+    "id": "bakunawa",
+    "name": "Bakunawa",
+    "tags": [
+      "moon",
+      "water"
+    ],
+    "type": "creature",
+    "culture": "Visayan",
+    "sources": [
+      "Damiana L. Eugenio, Philippine Folk Literature: The Myths (1993)"
+    ],
+    "summary": "A great serpent that tries to devour the moon.",
+    "description": "In Visayan tradition the Bakunawa rises from the sea to swallow the moon. Communities beat drums and pots to drive it away."
+  },
+  {
+    "id": "lam-ang",
+    "name": "Lam-ang",
+    "tags": [
+      "strength",
+      "water"
+    ],
+    "type": "hero",
+    "culture": "Ilocano",
+    "sources": [
+      "Damiana L. Eugenio, Philippine Folk Literature: The Myths (1993)"
+    ],
+    "summary": "The hero of an Ilocano epic.",
+    "description": "Lam-ang speaks from birth and sets out to find his missing father. He later wins Ines Kannoyan, dies while diving for a fish, and is restored to life from his bones."
+  },
+  {
+    "id": "malakas-maganda",
+    "name": "Malakas and Maganda",
+    "tags": [
+      "creation",
+      "bird"
+    ],
+    "type": "story",
+    "culture": "Tagalog",
+    "sources": [
+      "Damiana L. Eugenio, Philippine Folk Literature: The Myths (1993)"
+    ],
+    "summary": "The first man and woman emerge from bamboo.",
+    "description": "A bird pecks at a bamboo stalk until it splits open, and Malakas (strong) and Maganda (beautiful) step out. Tellings vary in how the bird and the bamboo came to be."
+  }
+]

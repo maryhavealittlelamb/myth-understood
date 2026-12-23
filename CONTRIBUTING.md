@@ -11,8 +11,9 @@ Add an object to the right file in `public/api/`:
   "id": "lowercase-with-hyphens",
   "name": "Name",
   "culture": "Specific culture, such as Irish or Welsh",
-  "type": "deity, creature, hero or story (pick one)",
+  "type": "deity, creature, hero, story, place or artifact (pick one)",
   "summary": "One or two sentences in your own words.",
+  "description": "A short paragraph with more detail.",
   "tags": ["water"],
   "sources": ["Author, Title (year), page or chapter"]
 }
