@@ -1,24 +1,26 @@
 import { useEffect, useState } from 'react';
 import { createClient } from '@supabase/supabase-js';
+import { LogIn, LogOut } from 'lucide-react';
+import { SUPABASE_URL, SUPABASE_KEY } from './config.js';
 
-export const supabase = createClient('https://qiecnvijrhwdjqxeanqd.supabase.co', 'sb_publishable_wv2bjHsMn5QNpB2_LUbUdw_c1aZsRVF');
+export const supabase = SUPABASE_URL ? createClient(SUPABASE_URL, SUPABASE_KEY) : null;
 
-export default function Account() {
-  const [user, setUser] = useState(null);
-
+export function useUserId() {
+  const [id, setId] = useState(null);
   useEffect(() => {
-    const { data } = supabase.auth.onAuthStateChange((_event, session) =>
-      setUser(session?.user ?? null));
+    if (!supabase) return;
+    const { data } = supabase.auth.onAuthStateChange((_e, s) => setId(s?.user.id ?? null));
     return () => data.subscription.unsubscribe();
   }, []);
+  return id;
+}
 
-  if (!user) {
-    return (
-      <button onClick={() => supabase.auth.signInWithOAuth({
-        provider: 'github',
-        options: { redirectTo: location.origin + location.pathname },
-      })}>Sign in with GitHub</button>
-    );
-  }
-  return <button onClick={() => supabase.auth.signOut()}>Sign out ({user.user_metadata.user_name})</button>;
+export default function Account() {
+  const id = useUserId();
+  if (!supabase) return null;
+  return id ? (
+    <button onClick={() => supabase.auth.signOut()}><LogOut size={16} />Sign out</button>
+  ) : (
+    <button onClick={() => supabase.auth.signInWithOAuth({ provider: 'github', options: { redirectTo: location.origin + location.pathname } })}><LogIn size={16} />Sign in</button>
+  );
 }

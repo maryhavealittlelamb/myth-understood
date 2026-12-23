@@ -12,7 +12,8 @@
       "Michael Ashkenazi, Handbook of Japanese Mythology (2003)"
     ],
     "summary": "The sun goddess.",
-    "description": "Amaterasu hides in a cave after her brother Susanoo's violence, leaving the world dark. The other kami draw her out with laughter, dance and a mirror. She is honoured at Ise."
+    "description": "Amaterasu hides in a cave after her brother Susanoo's violence, leaving the world dark. The other kami draw her out with laughter, dance and a mirror. She is honoured at Ise.",
+    "pronunciation": "ah-mah-teh-RAH-soo"
   },
   {
     "id": "inari",
@@ -26,7 +27,8 @@
       "Michael Ashkenazi, Handbook of Japanese Mythology (2003)"
     ],
     "summary": "A kami of rice and prosperity.",
-    "description": "Inari is honoured at thousands of shrines, including Fushimi Inari in Kyoto. Foxes serve as messengers and their statues guard the shrines."
+    "description": "Inari is honoured at thousands of shrines, including Fushimi Inari in Kyoto. Foxes serve as messengers and their statues guard the shrines.",
+    "pronunciation": "ee-NAH-ree"
   },
   {
     "id": "kappa",
@@ -40,7 +42,8 @@
       "Michael Ashkenazi, Handbook of Japanese Mythology (2003)"
     ],
     "summary": "A water being from folklore.",
-    "description": "The kappa has a dish of water on its head that holds its strength. It is mischievous or dangerous, and is said to love cucumbers."
+    "description": "The kappa has a dish of water on its head that holds its strength. It is mischievous or dangerous, and is said to love cucumbers.",
+    "pronunciation": "KAHP-pah"
   },
   {
     "id": "yamata-no-orochi",
@@ -55,7 +58,8 @@
       "Michael Ashkenazi, Handbook of Japanese Mythology (2003)"
     ],
     "summary": "An eight-headed serpent.",
-    "description": "Susanoo makes the serpent drunk on sake and cuts it down to save a maiden. In its tail he finds the sword later called Kusanagi."
+    "description": "Susanoo makes the serpent drunk on sake and cuts it down to save a maiden. In its tail he finds the sword later called Kusanagi.",
+    "pronunciation": "yah-mah-tah noh oh-ROH-chee"
   },
   {
     "id": "kusanagi",
@@ -70,7 +74,8 @@
       "Michael Ashkenazi, Handbook of Japanese Mythology (2003)"
     ],
     "summary": "A sacred sword among the imperial regalia.",
-    "description": "Found by Susanoo and given to Amaterasu, it is later used by the hero Yamato Takeru, who cuts grass to escape a fire."
+    "description": "Found by Susanoo and given to Amaterasu, it is later used by the hero Yamato Takeru, who cuts grass to escape a fire.",
+    "pronunciation": "koo-sah-NAH-gee"
   },
   {
     "id": "izanagi-izanami",
@@ -85,6 +90,7 @@
       "Michael Ashkenazi, Handbook of Japanese Mythology (2003)"
     ],
     "summary": "The pair who form the islands of Japan.",
-    "description": "They stir the sea with a jewelled spear and create the first island. After Izanami dies, Izanagi follows her to the land of the dead but flees what he sees there."
+    "description": "They stir the sea with a jewelled spear and create the first island. After Izanami dies, Izanagi follows her to the land of the dead but flees what he sees there.",
+    "pronunciation": "ee-zah-NAH-gee, ee-zah-NAH-mee"
   }
 ]

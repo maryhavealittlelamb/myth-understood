@@ -12,7 +12,11 @@
       "Timothy Gantz, Early Greek Myth (1993)"
     ],
     "summary": "King of the gods and lord of the sky.",
-    "description": "Zeus overthrows his father Cronus and rules from Olympus. He controls thunder and lightning and was looked to as a guardian of oaths and guests."
+    "description": "Zeus overthrows his father Cronus and rules from Olympus. He controls thunder and lightning and was looked to as a guardian of oaths and guests.",
+    "pronunciation": "ZOOS",
+    "image": "greek-zeus.jpg",
+    "imageCredit": "Unknown artistUnknown artist, Public domain",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Zeus_Otricoli_Pio-Clementino_Inv257.jpg"
   },
   {
     "id": "athena",
@@ -27,7 +31,11 @@
       "Timothy Gantz, Early Greek Myth (1993)"
     ],
     "summary": "Goddess of wisdom, craft and war strategy.",
-    "description": "Athena is born from the head of Zeus. She is the patron of Athens and helps heroes such as Odysseus and Perseus."
+    "description": "Athena is born from the head of Zeus. She is the patron of Athens and helps heroes such as Odysseus and Perseus.",
+    "pronunciation": "uh-THEE-nuh",
+    "image": "greek-athena.jpg",
+    "imageCredit": "Jastrow, Public domain",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mattei_Athena_Louvre_Ma530_n2.jpg"
   },
   {
     "id": "medusa",
@@ -41,7 +49,11 @@
       "Timothy Gantz, Early Greek Myth (1993)"
     ],
     "summary": "A Gorgon whose gaze turns people to stone.",
-    "description": "Medusa is the only mortal one of three Gorgon sisters. Perseus beheads her by watching her reflection, and Pegasus springs from her body."
+    "description": "Medusa is the only mortal one of three Gorgon sisters. Perseus beheads her by watching her reflection, and Pegasus springs from her body.",
+    "pronunciation": "meh-DOO-suh",
+    "image": "greek-medusa.jpg",
+    "imageCredit": "user:shakko, CC BY-SA 3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gorgona_pushkin.jpg"
   },
   {
     "id": "heracles",
@@ -55,7 +67,8 @@
       "Timothy Gantz, Early Greek Myth (1993)"
     ],
     "summary": "A hero famed for his twelve labours.",
-    "description": "Son of Zeus and Alcmene, Heracles is pursued by Hera's anger. His labours include defeating the Nemean lion and the Hydra, and he is finally received among the gods."
+    "description": "Son of Zeus and Alcmene, Heracles is pursued by Hera's anger. His labours include defeating the Nemean lion and the Hydra, and he is finally received among the gods.",
+    "pronunciation": "HAIR-uh-kleez"
   },
   {
     "id": "persephone",
@@ -70,7 +83,8 @@
       "Timothy Gantz, Early Greek Myth (1993)"
     ],
     "summary": "A story of loss, return and the turning year.",
-    "description": "Hades takes Persephone to the underworld and her mother Demeter lets the earth go barren in grief. Because Persephone has eaten pomegranate seeds, she must return below for part of each year."
+    "description": "Hades takes Persephone to the underworld and her mother Demeter lets the earth go barren in grief. Because Persephone has eaten pomegranate seeds, she must return below for part of each year.",
+    "pronunciation": "per-SEF-uh-nee"
   },
   {
     "id": "underworld-hades",
@@ -85,6 +99,7 @@
       "Timothy Gantz, Early Greek Myth (1993)"
     ],
     "summary": "The realm of the dead ruled by Hades.",
-    "description": "Souls cross the water with the ferryman Charon, and the hound Cerberus guards the way out. It includes Tartarus for punishment and the Elysian Fields for the favoured."
+    "description": "Souls cross the water with the ferryman Charon, and the hound Cerberus guards the way out. It includes Tartarus for punishment and the Elysian Fields for the favoured.",
+    "pronunciation": "HAY-deez"
   }
 ]

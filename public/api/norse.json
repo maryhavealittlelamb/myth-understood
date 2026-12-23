@@ -12,7 +12,8 @@
       "John Lindow, Norse Mythology (2001)"
     ],
     "summary": "A god of wisdom, war and poetry.",
-    "description": "Odin gives up an eye for a drink from the well of wisdom and hangs on the world tree to learn the runes. His ravens bring him news of the world."
+    "description": "Odin gives up an eye for a drink from the well of wisdom and hangs on the world tree to learn the runes. His ravens bring him news of the world.",
+    "pronunciation": "OH-din"
   },
   {
     "id": "freyja",
@@ -27,7 +28,8 @@
       "John Lindow, Norse Mythology (2001)"
     ],
     "summary": "A goddess of love, fertility and magic.",
-    "description": "Freyja rides in a chariot drawn by cats and owns the necklace Brisingamen. She receives half of those slain in battle."
+    "description": "Freyja rides in a chariot drawn by cats and owns the necklace Brisingamen. She receives half of those slain in battle.",
+    "pronunciation": "FRAY-ah"
   },
   {
     "id": "fenrir",
@@ -41,7 +43,8 @@
       "John Lindow, Norse Mythology (2001)"
     ],
     "summary": "A monstrous wolf bound by the gods.",
-    "description": "A child of Loki, Fenrir is bound with a magical fetter, and Tyr loses his hand in the process. At Ragnarok he breaks free and fights Odin."
+    "description": "A child of Loki, Fenrir is bound with a magical fetter, and Tyr loses his hand in the process. At Ragnarok he breaks free and fights Odin.",
+    "pronunciation": "FEN-reer"
   },
   {
     "id": "thor-giants",
@@ -56,7 +59,8 @@
       "John Lindow, Norse Mythology (2001)"
     ],
     "summary": "The thunder god who guards against giants.",
-    "description": "Thor wields the hammer Mjolnir and protects gods and humans. At Ragnarok he kills the world serpent but dies from its venom."
+    "description": "Thor wields the hammer Mjolnir and protects gods and humans. At Ragnarok he kills the world serpent but dies from its venom.",
+    "pronunciation": "THOR"
   },
   {
     "id": "mjolnir",
@@ -71,7 +75,8 @@
       "John Lindow, Norse Mythology (2001)"
     ],
     "summary": "Thor's hammer, made by dwarves.",
-    "description": "The dwarf brothers forge a hammer that always strikes its mark, though its handle is short. Small hammer pendants were worn in the Viking Age."
+    "description": "The dwarf brothers forge a hammer that always strikes its mark, though its handle is short. Small hammer pendants were worn in the Viking Age.",
+    "pronunciation": "MYOL-neer"
   },
   {
     "id": "ragnarok",
@@ -86,6 +91,7 @@
       "John Lindow, Norse Mythology (2001)"
     ],
     "summary": "The fall of the gods and a world renewed.",
-    "description": "A great winter and battle bring the death of many gods and the flooding of the earth. Afterwards the land rises again and survivors begin anew."
+    "description": "A great winter and battle bring the death of many gods and the flooding of the earth. Afterwards the land rises again and survivors begin anew.",
+    "pronunciation": "RAHG-nuh-rok"
   }
 ]

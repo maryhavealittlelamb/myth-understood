@@ -12,7 +12,8 @@
       "Wendy Doniger, Hindu Myths (1975)"
     ],
     "summary": "The elephant-headed deity revered as the remover of obstacles and honored at new beginnings.",
-    "description": "Ganesha is the son of Parvati and, in most tellings, Shiva. A widely told story explains that he received his elephant head after Shiva, not knowing him, cut off his original one. Devotees honour him before journeys, studies and ceremonies, and celebrate him at Ganesh Chaturthi."
+    "description": "Ganesha is the son of Parvati and, in most tellings, Shiva. A widely told story explains that he received his elephant head after Shiva, not knowing him, cut off his original one. Devotees honour him before journeys, studies and ceremonies, and celebrate him at Ganesh Chaturthi.",
+    "pronunciation": "guh-NAY-shuh"
   },
   {
     "id": "saraswati",
@@ -28,7 +29,8 @@
       "David Kinsley, Hindu Goddesses (1986)"
     ],
     "summary": "Goddess of knowledge, speech, music and the arts.",
-    "description": "Saraswati is often shown in white, holding a veena and a book, with a swan nearby. Early hymns praise her as a river, and later traditions emphasise learning and speech. Students and musicians honour her, especially at Vasant Panchami."
+    "description": "Saraswati is often shown in white, holding a veena and a book, with a swan nearby. Early hymns praise her as a river, and later traditions emphasise learning and speech. Students and musicians honour her, especially at Vasant Panchami.",
+    "pronunciation": "suh-RUS-wuh-tee"
   },
   {
     "id": "garuda",
@@ -43,7 +45,8 @@
       "Wendy Doniger, Hindu Myths (1975)"
     ],
     "summary": "A mighty divine bird who serves as the mount of Vishnu and is an enemy of serpents.",
-    "description": "Garuda is born with tremendous strength. In the Mahabharata he wins the nectar of immortality to free his mother from servitude to the serpents. He is often shown with a human body and a bird's wings and beak, and is a national emblem in Indonesia and Thailand."
+    "description": "Garuda is born with tremendous strength. In the Mahabharata he wins the nectar of immortality to free his mother from servitude to the serpents. He is often shown with a human body and a bird's wings and beak, and is a national emblem in Indonesia and Thailand.",
+    "pronunciation": "guh-ROO-duh"
   },
   {
     "id": "hanuman",
@@ -58,7 +61,8 @@
       "Valmiki, Ramayana, Sundara Kanda"
     ],
     "summary": "Revered for strength and devotion to Rama, he leaps to Lanka to find Sita in the Ramayana. Widely worshipped as a deity.",
-    "description": "Hanuman is the son of the wind god and Anjana. In the Ramayana he crosses the ocean to Lanka, finds Sita and carries Rama's message to her. Devotees see him as a model of courage, service and humility."
+    "description": "Hanuman is the son of the wind god and Anjana. In the Ramayana he crosses the ocean to Lanka, finds Sita and carries Rama's message to her. Devotees see him as a model of courage, service and humility.",
+    "pronunciation": "HUH-noo-mahn"
   },
   {
     "id": "churning-of-the-ocean",
@@ -73,7 +77,8 @@
       "Wendy Doniger, Hindu Myths (1975)"
     ],
     "summary": "Devas and asuras churn the cosmic ocean to obtain the nectar of immortality, and Shiva swallows the poison that emerges.",
-    "description": "The devas and asuras use Mount Mandara as a churning rod and the serpent Vasuki as a rope, while Vishnu as a tortoise supports the mountain. Treasures rise from the water, including a deadly poison that Shiva holds in his throat. When the nectar appears, the two sides struggle for it."
+    "description": "The devas and asuras use Mount Mandara as a churning rod and the serpent Vasuki as a rope, while Vishnu as a tortoise supports the mountain. Treasures rise from the water, including a deadly poison that Shiva holds in his throat. When the nectar appears, the two sides struggle for it.",
+    "pronunciation": "suh-MOO-druh MUN-thuh-nuh"
   },
   {
     "id": "mount-meru",
@@ -88,6 +93,7 @@
       "Wendy Doniger, Hindu Myths (1975)"
     ],
     "summary": "The sacred mountain at the centre of the cosmos.",
-    "description": "Meru is described as the axis of the universe, with the heavens of the gods around its heights. It is also important in Buddhist and Jain cosmology, and has influenced temple architecture."
+    "description": "Meru is described as the axis of the universe, with the heavens of the gods around its heights. It is also important in Buddhist and Jain cosmology, and has influenced temple architecture.",
+    "pronunciation": "MAY-roo"
   }
 ]

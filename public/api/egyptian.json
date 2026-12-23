@@ -12,7 +12,11 @@
       "Richard H. Wilkinson, The Complete Gods and Goddesses of Ancient Egypt (2003)"
     ],
     "summary": "The sun god, who crosses the sky by boat and passes through the underworld each night before rising again.",
-    "description": "Ra was pictured sailing the sky in a boat by day and travelling through the underworld by night. There he faced the serpent Apophis, who tried to stop the sun from returning. He is often shown with a falcon head crowned by a sun disk, and Egyptian kings styled themselves as his sons."
+    "description": "Ra was pictured sailing the sky in a boat by day and travelling through the underworld by night. There he faced the serpent Apophis, who tried to stop the sun from returning. He is often shown with a falcon head crowned by a sun disk, and Egyptian kings styled themselves as his sons.",
+    "pronunciation": "RAH",
+    "image": "egyptian-ra.png",
+    "imageCredit": "Jeff Dahl, CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Re-Horakhty.svg"
   },
   {
     "id": "isis",
@@ -27,7 +31,11 @@
       "Geraldine Pinch, Egyptian Mythology (2002)"
     ],
     "summary": "A goddess of magic and protection who searches for her husband Osiris and guards their son Horus.",
-    "description": "Isis is known for her skill in magic and her loyalty to her family. After Osiris was killed she searched for him, and she raised their son Horus in hiding until he could claim the throne. Her worship later spread well beyond Egypt, across the Mediterranean world."
+    "description": "Isis is known for her skill in magic and her loyalty to her family. After Osiris was killed she searched for him, and she raised their son Horus in hiding until he could claim the throne. Her worship later spread well beyond Egypt, across the Mediterranean world.",
+    "pronunciation": "EYE-sis",
+    "image": "egyptian-isis.png",
+    "imageCredit": "Jeff Dahl, CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Isis.svg"
   },
   {
     "id": "anubis",
@@ -42,7 +50,11 @@
       "Richard H. Wilkinson, The Complete Gods and Goddesses of Ancient Egypt (2003)"
     ],
     "summary": "A jackal-headed god of embalming who attends the dead and the weighing of the heart.",
-    "description": "Anubis watched over embalming and guided the dead. In scenes of judgment he tends the scales on which a person's heart is weighed against the feather of Maat, which stands for truth and order. His black colour is linked to the fertile soil and to rebirth."
+    "description": "Anubis watched over embalming and guided the dead. In scenes of judgment he tends the scales on which a person's heart is weighed against the feather of Maat, which stands for truth and order. His black colour is linked to the fertile soil and to rebirth.",
+    "pronunciation": "uh-NOO-bis",
+    "image": "egyptian-anubis.png",
+    "imageCredit": "Jeff Dahl, CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Anubis_standing.svg"
   },
   {
     "id": "ammit",
@@ -57,7 +69,11 @@
       "Geraldine Pinch, Egyptian Mythology (2002)"
     ],
     "summary": "Part crocodile, lion and hippopotamus, she devours hearts that fail the judgment of the dead.",
-    "description": "Ammit waits beside the scales during the judgment of the dead. If a heart is heavier than the feather of Maat, she eats it and the person loses the chance of an afterlife. She was not worshipped as other deities were and served mainly as a warning."
+    "description": "Ammit waits beside the scales during the judgment of the dead. If a heart is heavier than the feather of Maat, she eats it and the person loses the chance of an afterlife. She was not worshipped as other deities were and served mainly as a warning.",
+    "pronunciation": "AH-mit",
+    "image": "egyptian-ammit.png",
+    "imageCredit": "Jeff Dahl, CC BY-SA 4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ammit.svg"
   },
   {
     "id": "osiris-myth",
@@ -72,7 +88,11 @@
       "Geraldine Pinch, Egyptian Mythology (2002)"
     ],
     "summary": "Osiris is killed by his brother Seth, restored through the efforts of Isis, and becomes ruler of the dead.",
-    "description": "Seth kills his brother Osiris to take the throne, and in later tellings cuts the body apart. Isis, helped by her sister Nephthys, recovers and restores him long enough to conceive Horus. Osiris becomes king of the dead, while Horus grows up to challenge Seth for the rule of the living."
+    "description": "Seth kills his brother Osiris to take the throne, and in later tellings cuts the body apart. Isis, helped by her sister Nephthys, recovers and restores him long enough to conceive Horus. Osiris becomes king of the dead, while Horus grows up to challenge Seth for the rule of the living.",
+    "pronunciation": "oh-SIGH-ris",
+    "image": "egyptian-osiris-myth.jpg",
+    "imageCredit": "Rama, CC BY-SA 3.0 fr",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jewel_Osiris_family-E_6204-IMG_0641-gradient.jpg"
   },
   {
     "id": "duat",
@@ -87,6 +107,7 @@
       "Richard H. Wilkinson, The Complete Gods and Goddesses of Ancient Egypt (2003)"
     ],
     "summary": "The realm the sun passes through at night.",
-    "description": "The Duat is the hidden region of the dead and of the sun's night journey. Funerary texts describe its gates, caverns and dangers, and give knowledge meant to help the dead pass through safely."
+    "description": "The Duat is the hidden region of the dead and of the sun's night journey. Funerary texts describe its gates, caverns and dangers, and give knowledge meant to help the dead pass through safely.",
+    "pronunciation": "DOO-aht"
   }
 ]

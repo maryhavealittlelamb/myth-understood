@@ -13,7 +13,8 @@
       "James MacKillop, Dictionary of Celtic Mythology (1998)"
     ],
     "summary": "A figure of the Tuatha Dé Danann associated with poetry, healing and smithcraft.",
-    "description": "Irish sources describe Brigid as a daughter of the Dagda, honoured by poets. She shares her name and several traits with Saint Brigid of Kildare, and scholars discuss how the two traditions are connected. The festival of Imbolc is associated with the name."
+    "description": "Irish sources describe Brigid as a daughter of the Dagda, honoured by poets. She shares her name and several traits with Saint Brigid of Kildare, and scholars discuss how the two traditions are connected. The festival of Imbolc is associated with the name.",
+    "pronunciation": "BRIJ-id"
   },
   {
     "id": "cu-chulainn",
@@ -27,7 +28,8 @@
       "Thomas Kinsella (trans.), The Táin (1969)"
     ],
     "summary": "The great warrior of Ulster, who defends his province single-handed in the Táin.",
-    "description": "Born Sétanta, he earns his name, the Hound of Culann, after killing a smith's guard dog and offering to take its place. In the Táin he holds a ford against the army of Connacht while the men of Ulster are unable to fight. His battle frenzy twists his body beyond recognition."
+    "description": "Born Sétanta, he earns his name, the Hound of Culann, after killing a smith's guard dog and offering to take its place. In the Táin he holds a ford against the army of Connacht while the men of Ulster are unable to fight. His battle frenzy twists his body beyond recognition.",
+    "pronunciation": "koo KHULL-in"
   },
   {
     "id": "banshee",
@@ -41,7 +43,8 @@
       "James MacKillop, Dictionary of Celtic Mythology (1998)"
     ],
     "summary": "A supernatural woman whose keening is taken as a warning of a death in a family.",
-    "description": "The bean sí, or woman of the otherworld mound, is heard crying or wailing before a death. Tradition often links her to particular families. She is usually a messenger rather than the cause of the death, and descriptions of her range from a young woman to an old one."
+    "description": "The bean sí, or woman of the otherworld mound, is heard crying or wailing before a death. Tradition often links her to particular families. She is usually a messenger rather than the cause of the death, and descriptions of her range from a young woman to an old one.",
+    "pronunciation": "BAN-shee"
   },
   {
     "id": "rhiannon",
@@ -56,7 +59,8 @@
       "Sioned Davies (trans.), The Mabinogion (2007)"
     ],
     "summary": "A woman of the Otherworld in the Mabinogi, known for her horse and her endurance of a false accusation. Scholars often connect her with an earlier goddess.",
-    "description": "In the first branch of the Mabinogi she rides past Pwyll on a horse that no one can overtake, and later marries him. When her newborn son disappears she is falsely blamed and made to carry visitors on her back as penance. The child is eventually found and her name is cleared."
+    "description": "In the first branch of the Mabinogi she rides past Pwyll on a horse that no one can overtake, and later marries him. When her newborn son disappears she is falsely blamed and made to carry visitors on her back as penance. The child is eventually found and her name is cleared.",
+    "pronunciation": "hree-AN-on"
   },
   {
     "id": "blodeuwedd",
@@ -71,7 +75,8 @@
       "Sioned Davies (trans.), The Mabinogion (2007)"
     ],
     "summary": "A woman made from flowers to be a wife for Lleu betrays him and is turned into an owl.",
-    "description": "Lleu is cursed never to have a human wife, so Math and Gwydion make one from the flowers of oak, broom and meadowsweet. She falls in love with Gronw Pebr and they plot Lleu's death. Lleu survives, and Gwydion turns her into an owl."
+    "description": "Lleu is cursed never to have a human wife, so Math and Gwydion make one from the flowers of oak, broom and meadowsweet. She falls in love with Gronw Pebr and they plot Lleu's death. Lleu survives, and Gwydion turns her into an owl.",
+    "pronunciation": "bloh-DAY-weth"
   },
   {
     "id": "cauldron-of-rebirth",
@@ -86,6 +91,7 @@
       "Sioned Davies (trans.), The Mabinogion (2007)"
     ],
     "summary": "A Welsh cauldron that revives dead warriors.",
-    "description": "In the second branch of the Mabinogi, Bran gives the cauldron to the king of Ireland. Warriors placed in it rise the next day able to fight but unable to speak. It is finally broken from the inside."
+    "description": "In the second branch of the Mabinogi, Bran gives the cauldron to the king of Ireland. Warriors placed in it rise the next day able to fight but unable to speak. It is finally broken from the inside.",
+    "pronunciation": "KAWL-dron of rebirth"
   }
 ]

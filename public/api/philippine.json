@@ -12,7 +12,8 @@
       "Damiana L. Eugenio, Philippine Folk Literature: The Myths (1993)"
     ],
     "summary": "The supreme deity in early Tagalog belief.",
-    "description": "Spanish-era accounts record Bathala as the creator and highest being of the Tagalogs. Offerings and prayers were often made through ancestors and lesser spirits."
+    "description": "Spanish-era accounts record Bathala as the creator and highest being of the Tagalogs. Offerings and prayers were often made through ancestors and lesser spirits.",
+    "pronunciation": "bat-HAH-lah"
   },
   {
     "id": "magbabaya",
@@ -26,7 +27,8 @@
       "Damiana L. Eugenio, Philippine Folk Literature: The Myths (1993)"
     ],
     "summary": "The great creator in Bukidnon belief.",
-    "description": "Among the Bukidnon of Mindanao, Magbabaya is revered as a supreme power. The name is also used in prayer and ritual, and remains meaningful to communities today."
+    "description": "Among the Bukidnon of Mindanao, Magbabaya is revered as a supreme power. The name is also used in prayer and ritual, and remains meaningful to communities today.",
+    "pronunciation": "mag-bah-BAH-yah"
   },
   {
     "id": "minokawa",
@@ -41,7 +43,8 @@
       "Damiana L. Eugenio, Philippine Folk Literature: The Myths (1993)"
     ],
     "summary": "A giant bird said to swallow the moon.",
-    "description": "The Bagobo told of an enormous bird that causes eclipses by swallowing the moon or sun. People made loud noise so that it would open its mouth and release the light."
+    "description": "The Bagobo told of an enormous bird that causes eclipses by swallowing the moon or sun. People made loud noise so that it would open its mouth and release the light.",
+    "pronunciation": "mee-noh-KAH-wah"
   },
   {
     "id": "bakunawa",
@@ -56,7 +59,8 @@
       "Damiana L. Eugenio, Philippine Folk Literature: The Myths (1993)"
     ],
     "summary": "A great serpent that tries to devour the moon.",
-    "description": "In Visayan tradition the Bakunawa rises from the sea to swallow the moon. Communities beat drums and pots to drive it away."
+    "description": "In Visayan tradition the Bakunawa rises from the sea to swallow the moon. Communities beat drums and pots to drive it away.",
+    "pronunciation": "bah-koo-NAH-wah"
   },
   {
     "id": "lam-ang",
@@ -71,7 +75,11 @@
       "Damiana L. Eugenio, Philippine Folk Literature: The Myths (1993)"
     ],
     "summary": "The hero of an Ilocano epic.",
-    "description": "Lam-ang speaks from birth and sets out to find his missing father. He later wins Ines Kannoyan, dies while diving for a fish, and is restored to life from his bones."
+    "description": "Lam-ang speaks from birth and sets out to find his missing father. He later wins Ines Kannoyan, dies while diving for a fish, and is restored to life from his bones.",
+    "pronunciation": "lahm-AHNG",
+    "image": "philippine-lam-ang.jpg",
+    "imageCredit": "Rodsan18, CC BY-SA 3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Lam-Ang_Philippine_folklore_hero.JPG"
   },
   {
     "id": "malakas-maganda",
@@ -86,6 +94,7 @@
       "Damiana L. Eugenio, Philippine Folk Literature: The Myths (1993)"
     ],
     "summary": "The first man and woman emerge from bamboo.",
-    "description": "A bird pecks at a bamboo stalk until it splits open, and Malakas (strong) and Maganda (beautiful) step out. Tellings vary in how the bird and the bamboo came to be."
+    "description": "A bird pecks at a bamboo stalk until it splits open, and Malakas (strong) and Maganda (beautiful) step out. Tellings vary in how the bird and the bamboo came to be.",
+    "pronunciation": "mah-lah-KAHS, mah-gahn-DAH"
   }
 ]
