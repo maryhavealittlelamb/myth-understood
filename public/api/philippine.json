@@ -13,7 +13,10 @@
     ],
     "summary": "The supreme deity in early Tagalog belief.",
     "description": "Spanish-era accounts record Bathala as the creator and highest being of the Tagalogs. Offerings and prayers were often made through ancestors and lesser spirits.",
-    "pronunciation": "bat-HAH-lah"
+    "pronunciation": "bat-HAH-lah",
+    "related": [
+      "malakas-maganda"
+    ]
   },
   {
     "id": "magbabaya",
@@ -44,7 +47,10 @@
     ],
     "summary": "A giant bird said to swallow the moon.",
     "description": "The Bagobo told of an enormous bird that causes eclipses by swallowing the moon or sun. People made loud noise so that it would open its mouth and release the light.",
-    "pronunciation": "mee-noh-KAH-wah"
+    "pronunciation": "mee-noh-KAH-wah",
+    "related": [
+      "bakunawa"
+    ]
   },
   {
     "id": "bakunawa",
@@ -60,7 +66,10 @@
     ],
     "summary": "A great serpent that tries to devour the moon.",
     "description": "In Visayan tradition the Bakunawa rises from the sea to swallow the moon. Communities beat drums and pots to drive it away.",
-    "pronunciation": "bah-koo-NAH-wah"
+    "pronunciation": "bah-koo-NAH-wah",
+    "related": [
+      "minokawa"
+    ]
   },
   {
     "id": "lam-ang",
@@ -95,6 +104,9 @@
     ],
     "summary": "The first man and woman emerge from bamboo.",
     "description": "A bird pecks at a bamboo stalk until it splits open, and Malakas (strong) and Maganda (beautiful) step out. Tellings vary in how the bird and the bamboo came to be.",
-    "pronunciation": "mah-lah-KAHS, mah-gahn-DAH"
+    "pronunciation": "mah-lah-KAHS, mah-gahn-DAH",
+    "related": [
+      "bathala"
+    ]
   }
 ]

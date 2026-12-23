@@ -16,7 +16,13 @@
     "pronunciation": "ZOOS",
     "image": "greek-zeus.jpg",
     "imageCredit": "Unknown artistUnknown artist, Public domain",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Zeus_Otricoli_Pio-Clementino_Inv257.jpg"
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Zeus_Otricoli_Pio-Clementino_Inv257.jpg",
+    "related": [
+      "athena",
+      "heracles",
+      "persephone",
+      "underworld-hades"
+    ]
   },
   {
     "id": "athena",
@@ -35,7 +41,12 @@
     "pronunciation": "uh-THEE-nuh",
     "image": "greek-athena.jpg",
     "imageCredit": "Jastrow, Public domain",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Mattei_Athena_Louvre_Ma530_n2.jpg"
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mattei_Athena_Louvre_Ma530_n2.jpg",
+    "related": [
+      "zeus",
+      "heracles",
+      "medusa"
+    ]
   },
   {
     "id": "medusa",
@@ -53,7 +64,10 @@
     "pronunciation": "meh-DOO-suh",
     "image": "greek-medusa.jpg",
     "imageCredit": "user:shakko, CC BY-SA 3.0",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Gorgona_pushkin.jpg"
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gorgona_pushkin.jpg",
+    "related": [
+      "athena"
+    ]
   },
   {
     "id": "heracles",
@@ -68,7 +82,11 @@
     ],
     "summary": "A hero famed for his twelve labours.",
     "description": "Son of Zeus and Alcmene, Heracles is pursued by Hera's anger. His labours include defeating the Nemean lion and the Hydra, and he is finally received among the gods.",
-    "pronunciation": "HAIR-uh-kleez"
+    "pronunciation": "HAIR-uh-kleez",
+    "related": [
+      "zeus",
+      "athena"
+    ]
   },
   {
     "id": "persephone",
@@ -84,7 +102,11 @@
     ],
     "summary": "A story of loss, return and the turning year.",
     "description": "Hades takes Persephone to the underworld and her mother Demeter lets the earth go barren in grief. Because Persephone has eaten pomegranate seeds, she must return below for part of each year.",
-    "pronunciation": "per-SEF-uh-nee"
+    "pronunciation": "per-SEF-uh-nee",
+    "related": [
+      "underworld-hades",
+      "zeus"
+    ]
   },
   {
     "id": "underworld-hades",
@@ -100,6 +122,10 @@
     ],
     "summary": "The realm of the dead ruled by Hades.",
     "description": "Souls cross the water with the ferryman Charon, and the hound Cerberus guards the way out. It includes Tartarus for punishment and the Elysian Fields for the favoured.",
-    "pronunciation": "HAY-deez"
+    "pronunciation": "HAY-deez",
+    "related": [
+      "persephone",
+      "zeus"
+    ]
   }
 ]

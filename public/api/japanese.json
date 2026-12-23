@@ -13,7 +13,12 @@
     ],
     "summary": "The sun goddess.",
     "description": "Amaterasu hides in a cave after her brother Susanoo's violence, leaving the world dark. The other kami draw her out with laughter, dance and a mirror. She is honoured at Ise.",
-    "pronunciation": "ah-mah-teh-RAH-soo"
+    "pronunciation": "ah-mah-teh-RAH-soo",
+    "related": [
+      "kusanagi",
+      "yamata-no-orochi",
+      "izanagi-izanami"
+    ]
   },
   {
     "id": "inari",
@@ -59,7 +64,11 @@
     ],
     "summary": "An eight-headed serpent.",
     "description": "Susanoo makes the serpent drunk on sake and cuts it down to save a maiden. In its tail he finds the sword later called Kusanagi.",
-    "pronunciation": "yah-mah-tah noh oh-ROH-chee"
+    "pronunciation": "yah-mah-tah noh oh-ROH-chee",
+    "related": [
+      "amaterasu",
+      "kusanagi"
+    ]
   },
   {
     "id": "kusanagi",
@@ -75,7 +84,11 @@
     ],
     "summary": "A sacred sword among the imperial regalia.",
     "description": "Found by Susanoo and given to Amaterasu, it is later used by the hero Yamato Takeru, who cuts grass to escape a fire.",
-    "pronunciation": "koo-sah-NAH-gee"
+    "pronunciation": "koo-sah-NAH-gee",
+    "related": [
+      "amaterasu",
+      "yamata-no-orochi"
+    ]
   },
   {
     "id": "izanagi-izanami",
@@ -91,6 +104,9 @@
     ],
     "summary": "The pair who form the islands of Japan.",
     "description": "They stir the sea with a jewelled spear and create the first island. After Izanami dies, Izanagi follows her to the land of the dead but flees what he sees there.",
-    "pronunciation": "ee-zah-NAH-gee, ee-zah-NAH-mee"
+    "pronunciation": "ee-zah-NAH-gee, ee-zah-NAH-mee",
+    "related": [
+      "amaterasu"
+    ]
   }
 ]

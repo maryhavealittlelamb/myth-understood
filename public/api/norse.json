@@ -13,7 +13,12 @@
     ],
     "summary": "A god of wisdom, war and poetry.",
     "description": "Odin gives up an eye for a drink from the well of wisdom and hangs on the world tree to learn the runes. His ravens bring him news of the world.",
-    "pronunciation": "OH-din"
+    "pronunciation": "OH-din",
+    "related": [
+      "fenrir",
+      "ragnarok",
+      "freyja"
+    ]
   },
   {
     "id": "freyja",
@@ -29,7 +34,10 @@
     ],
     "summary": "A goddess of love, fertility and magic.",
     "description": "Freyja rides in a chariot drawn by cats and owns the necklace Brisingamen. She receives half of those slain in battle.",
-    "pronunciation": "FRAY-ah"
+    "pronunciation": "FRAY-ah",
+    "related": [
+      "odin"
+    ]
   },
   {
     "id": "fenrir",
@@ -44,7 +52,11 @@
     ],
     "summary": "A monstrous wolf bound by the gods.",
     "description": "A child of Loki, Fenrir is bound with a magical fetter, and Tyr loses his hand in the process. At Ragnarok he breaks free and fights Odin.",
-    "pronunciation": "FEN-reer"
+    "pronunciation": "FEN-reer",
+    "related": [
+      "odin",
+      "ragnarok"
+    ]
   },
   {
     "id": "thor-giants",
@@ -60,7 +72,11 @@
     ],
     "summary": "The thunder god who guards against giants.",
     "description": "Thor wields the hammer Mjolnir and protects gods and humans. At Ragnarok he kills the world serpent but dies from its venom.",
-    "pronunciation": "THOR"
+    "pronunciation": "THOR",
+    "related": [
+      "mjolnir",
+      "ragnarok"
+    ]
   },
   {
     "id": "mjolnir",
@@ -76,7 +92,11 @@
     ],
     "summary": "Thor's hammer, made by dwarves.",
     "description": "The dwarf brothers forge a hammer that always strikes its mark, though its handle is short. Small hammer pendants were worn in the Viking Age.",
-    "pronunciation": "MYOL-neer"
+    "pronunciation": "MYOL-neer",
+    "related": [
+      "thor-giants",
+      "ragnarok"
+    ]
   },
   {
     "id": "ragnarok",
@@ -92,6 +112,12 @@
     ],
     "summary": "The fall of the gods and a world renewed.",
     "description": "A great winter and battle bring the death of many gods and the flooding of the earth. Afterwards the land rises again and survivors begin anew.",
-    "pronunciation": "RAHG-nuh-rok"
+    "pronunciation": "RAHG-nuh-rok",
+    "related": [
+      "odin",
+      "fenrir",
+      "thor-giants",
+      "mjolnir"
+    ]
   }
 ]

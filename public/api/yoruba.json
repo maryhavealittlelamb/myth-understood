@@ -13,7 +13,11 @@
     ],
     "summary": "The Supreme Being, source of existence, above the Orisha.",
     "description": "Olodumare is understood as the source of life and destiny. Worship is commonly directed through the Orisha, who act in particular areas of the world. Another widely used name is Olorun, meaning owner of the sky or heaven.",
-    "pronunciation": "oh-loh-doo-MAH-reh"
+    "pronunciation": "oh-loh-doo-MAH-reh",
+    "related": [
+      "creation-of-land",
+      "opon-ifa"
+    ]
   },
   {
     "id": "ogun",
@@ -29,7 +33,11 @@
     ],
     "summary": "Orisha of iron, toolmaking and war, honored by those who work with metal.",
     "description": "Ogun is honoured as the one who clears paths, using iron tools. Hunters, blacksmiths and drivers are among those who look to him. He is associated with both creation and destruction, and with keeping oaths.",
-    "pronunciation": "OH-goon"
+    "pronunciation": "OH-goon",
+    "related": [
+      "shango",
+      "oshun"
+    ]
   },
   {
     "id": "oshun",
@@ -46,7 +54,11 @@
     ],
     "summary": "Orisha of the Osun River, associated with love, fertility and healing.",
     "description": "Oshun is linked with sweetness, beauty, wealth and fertility. The sacred grove beside the river in Osogbo is a UNESCO World Heritage Site, and an annual festival honours her there. Her worship also continues in diaspora traditions in Cuba and Brazil.",
-    "pronunciation": "OH-shoon"
+    "pronunciation": "OH-shoon",
+    "related": [
+      "ogun",
+      "shango"
+    ]
   },
   {
     "id": "shango",
@@ -62,7 +74,11 @@
     ],
     "summary": "Orisha of thunder and lightning, traditionally also remembered as a king of Oyo.",
     "description": "Shango is remembered for power, justice and a fiery temper. His emblem is the double axe, and drumming and dance are central to his worship. His traditions travelled with the diaspora, where he is known by names such as Changó and Xangô.",
-    "pronunciation": "SHAHN-goh"
+    "pronunciation": "SHAHN-goh",
+    "related": [
+      "ogun",
+      "oshun"
+    ]
   },
   {
     "id": "creation-of-land",
@@ -79,7 +95,10 @@
     ],
     "summary": "Earth is spread over the primeval waters and a bird scatters it to form land at Ile-Ife. Tellings differ on whether Obatala or Oduduwa does the work.",
     "description": "In the beginning there is only water. A being sent from the sky brings earth and a bird, often a five-toed hen, which scratches the soil outward until there is dry land. Ile-Ife is honoured as the place where this began.",
-    "pronunciation": "EE-leh EE-feh"
+    "pronunciation": "EE-leh EE-feh",
+    "related": [
+      "olodumare"
+    ]
   },
   {
     "id": "opon-ifa",
@@ -94,6 +113,9 @@
     ],
     "summary": "The carved tray used in Ifa divination.",
     "description": "A diviner, called a babalawo, marks signs in powder on the tray while consulting Ifa. The signs lead to verses that offer guidance. The face often carved on the rim is commonly identified with Eshu.",
-    "pronunciation": "OH-pohn EE-fah"
+    "pronunciation": "OH-pohn EE-fah",
+    "related": [
+      "olodumare"
+    ]
   }
 ]

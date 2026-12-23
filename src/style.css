@@ -3,7 +3,7 @@
 body { margin: 0; background: #fff; color: var(--ink); font: 16px/1.6 'Work Sans', sans-serif; }
 header, main { max-width: 1120px; margin: 0 auto; padding: 16px clamp(16px, 4vw, 32px); }
 header { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; border-bottom: 1px solid var(--line); }
-h1, h2, h3, .brand { font-family: 'Zilla Slab', serif; line-height: 1.2; }
+h1, h2, h3, .brand { font-family: 'Graduate', serif; font-weight: 400; line-height: 1.2; }
 h1 { font-size: clamp(2rem, 6vw, 2.8rem); margin: 16px 0 4px; }
 h3 { font-size: 1.35rem; margin: 6px 0; }
 a { color: var(--accent); }
@@ -46,3 +46,10 @@ figure .thumb { height: auto; min-height: 240px; max-height: 520px; border-radiu
   nav { order: 3; width: 100%; justify-content: space-around; }
   .brand { font-size: 1.25rem; }
 }
+h1 { font-size: clamp(1.6rem, 5vw, 2.4rem); }
+h3 { font-size: 1.15rem; }
+header { flex-direction: column; }
+.brand { flex-direction: column; gap: 6px; margin: 0; text-align: center; font-size: 1.5rem; text-transform: uppercase; }
+.brand svg { width: 72px; height: 72px; }
+select, .edit input { display: block; width: 100%; padding: 10px; font: inherit; color: inherit; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+@media (max-width: 700px) { nav a { min-width: 0; flex: 1; padding: 6px 2px; font-size: .7rem; } }

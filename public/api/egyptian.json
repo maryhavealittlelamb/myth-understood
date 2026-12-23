@@ -16,7 +16,10 @@
     "pronunciation": "RAH",
     "image": "egyptian-ra.png",
     "imageCredit": "Jeff Dahl, CC BY-SA 4.0",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Re-Horakhty.svg"
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Re-Horakhty.svg",
+    "related": [
+      "duat"
+    ]
   },
   {
     "id": "isis",
@@ -35,7 +38,11 @@
     "pronunciation": "EYE-sis",
     "image": "egyptian-isis.png",
     "imageCredit": "Jeff Dahl, CC BY-SA 4.0",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Isis.svg"
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Isis.svg",
+    "related": [
+      "osiris-myth",
+      "anubis"
+    ]
   },
   {
     "id": "anubis",
@@ -54,7 +61,13 @@
     "pronunciation": "uh-NOO-bis",
     "image": "egyptian-anubis.png",
     "imageCredit": "Jeff Dahl, CC BY-SA 4.0",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Anubis_standing.svg"
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Anubis_standing.svg",
+    "related": [
+      "isis",
+      "osiris-myth",
+      "ammit",
+      "duat"
+    ]
   },
   {
     "id": "ammit",
@@ -73,7 +86,11 @@
     "pronunciation": "AH-mit",
     "image": "egyptian-ammit.png",
     "imageCredit": "Jeff Dahl, CC BY-SA 4.0",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Ammit.svg"
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ammit.svg",
+    "related": [
+      "anubis",
+      "duat"
+    ]
   },
   {
     "id": "osiris-myth",
@@ -92,7 +109,11 @@
     "pronunciation": "oh-SIGH-ris",
     "image": "egyptian-osiris-myth.jpg",
     "imageCredit": "Rama, CC BY-SA 3.0 fr",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Jewel_Osiris_family-E_6204-IMG_0641-gradient.jpg"
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jewel_Osiris_family-E_6204-IMG_0641-gradient.jpg",
+    "related": [
+      "isis",
+      "anubis"
+    ]
   },
   {
     "id": "duat",
@@ -108,6 +129,11 @@
     ],
     "summary": "The realm the sun passes through at night.",
     "description": "The Duat is the hidden region of the dead and of the sun's night journey. Funerary texts describe its gates, caverns and dangers, and give knowledge meant to help the dead pass through safely.",
-    "pronunciation": "DOO-aht"
+    "pronunciation": "DOO-aht",
+    "related": [
+      "anubis",
+      "ammit",
+      "ra"
+    ]
   }
 ]

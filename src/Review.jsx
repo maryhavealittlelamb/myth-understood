@@ -2,29 +2,39 @@ import { useEffect, useState } from 'react';
 import { Check, TriangleAlert, ThumbsUp, Trash2 } from 'lucide-react';
 import { supabase, useUserId } from './Account.jsx';
 
-function Proposal({ item, entry, userId, isModerator, reload }) {
+function Proposal({ item, entry, isNew, userId, isModerator, reload }) {
   const [comment, setComment] = useState('');
   const [message, setMessage] = useState('');
   const count = (v) => item.reviews.filter((r) => r.verdict === v).length;
 
   const review = async (verdict) => {
     if (verdict === 'needs_fix' && !comment.trim()) return setMessage('Explain what needs fixing.');
-    const { error } = await supabase.from('reviews').upsert(
-      { proposal_id: item.id, reviewer: userId, verdict, comment: comment.trim() },
-      { onConflict: 'proposal_id,reviewer' });
+    const key = isNew ? 'submission_id' : 'proposal_id';
+    const { error } = await supabase.from(isNew ? 'submission_reviews' : 'reviews').upsert(
+      { [key]: item.id, reviewer: userId, verdict, comment: comment.trim() },
+      { onConflict: `${key},reviewer` });
     setMessage(error ? error.message : 'Review saved.');
     if (!error) reload();
   };
   const decide = async (approve) => {
-    const { error } = await supabase.rpc('decide', { p_id: item.id, p_approve: approve });
+    const { error } = await supabase.rpc(isNew ? 'decide_submission' : 'decide', { p_id: item.id, p_approve: approve });
     if (error) return setMessage(error.message);
     location.reload();
   };
 
   return (
     <article className="panel">
-      <h3>{entry?.name ?? item.entry_id}</h3>
-      {Object.entries(item.changes).map(([field, value]) => (
+      <h3>{isNew ? `New: ${item.data.name}` : entry?.name ?? item.entry_id}</h3>
+      {isNew && (
+        <>
+          <p>{item.myth} · {item.data.type} · {item.data.culture}</p>
+          {item.data.pronunciation && <p className="say">{item.data.pronunciation}</p>}
+          <p>{item.data.summary}</p>
+          <p>{item.data.description}</p>
+          <p><b>Themes:</b> {item.data.tags.join(', ')}</p>
+        </>
+      )}
+      {Object.entries(item.changes ?? {}).map(([field, value]) => (
         <div key={field}><p><b>Current {field}:</b> {entry?.[field]}</p><p><b>Proposed {field}:</b> {value}</p></div>
       ))}
       <p><b>Source:</b> {item.source}</p>
@@ -57,12 +67,16 @@ export default function Review({ entries }) {
   const [items, setItems] = useState(null);
   const [isModerator, setIsModerator] = useState(false);
   const [error, setError] = useState('');
+  const [added, setAdded] = useState([]);
 
   const load = async () => {
     if (!supabase) return setError('Add your Supabase details to src/config.js to use reviews.');
     const { data, error } = await supabase.from('proposals').select('*, reviews(*)').eq('status', 'pending').order('created_at');
     if (error) return setError(error.message);
     setItems(data);
+    const res = await supabase.from('submissions').select('*, reviews:submission_reviews(*)').eq('status', 'pending').order('created_at');
+    if (res.error) return setError(res.error.message);
+    setAdded(res.data);
   };
   useEffect(() => { load(); }, []);
   useEffect(() => {
@@ -75,7 +89,8 @@ export default function Review({ entries }) {
       <h1>Review edits</h1>
       <p>Open the source and check the claim before you vote.</p>
       {error && <p>{error}</p>}
-      {items?.length === 0 && <p>No edits are waiting.</p>}
+      {items?.length === 0 && added.length === 0 && <p>Nothing is waiting.</p>}
+      {added.map((item) => <Proposal key={`new-${item.id}`} isNew item={item} userId={userId} isModerator={isModerator} reload={load} />)}
       {items?.map((item) => (
         <Proposal key={item.id} item={item} userId={userId} isModerator={isModerator} reload={load}
           entry={entries.find((e) => e.myth === item.myth && e.id === item.entry_id)} />

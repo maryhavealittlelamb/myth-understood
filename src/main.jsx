@@ -1,14 +1,16 @@
 import { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { House, Compass, Info, CheckCheck, Crown, PawPrint, Shield, BookOpen, MapPin, Gem, Search, Shuffle, ArrowLeft, Volume2, LayoutGrid } from 'lucide-react';
-import '@fontsource/zilla-slab/600.css';
-import '@fontsource/zilla-slab/700.css';
+import { House, Compass, Info, CheckCheck, Crown, PawPrint, Shield, BookOpen, MapPin, Gem, Search, Shuffle, ArrowLeft, Volume2, LayoutGrid, Columns2, CirclePlus } from 'lucide-react';
+import '@fontsource/graduate/400.css';
 import '@fontsource/work-sans/400.css';
 import '@fontsource/work-sans/600.css';
 import './style.css';
 import Account, { supabase } from './Account.jsx';
 import EditForm from './EditForm.jsx';
 import Review from './Review.jsx';
+import AddEntry from './AddEntry.jsx';
+import Compare from './Compare.jsx';
+import { SaveButton, readSaved } from './saved.jsx';
 import WorldMap, { PLACES } from './WorldMap.jsx';
 
 const COLORS = { egyptian: '#9a6a00', aztec: '#00796b', celtic: '#2e7d32', hindu: '#b0305c', yoruba: '#3949ab', philippine: '#b23b1e', greek: '#1565a8', norse: '#455a64', japanese: '#7b2d6e' };
@@ -95,12 +97,17 @@ function Filterable({ entries, searchable }) {
 
 function Home({ myths, entries }) {
   const random = () => { const e = entries[Math.floor(Math.random() * entries.length)]; location.hash = `/entry/${e.myth}/${e.id}`; };
+  const today = entries[Math.floor(Date.now() / 86400000) % entries.length];
+  const saved = entries.filter((e) => readSaved().includes(`${e.myth}/${e.id}`));
   return (
     <>
       <h1>Old stories, by place</h1>
       <p>Choose a pin or a collection.</p>
       <button className="primary" onClick={random}><Shuffle size={16} />Random entry</button>
       <WorldMap myths={myths} />
+      <h2>Myth of the day</h2>
+      <Cards entries={[today]} />
+      <h2>Collections</h2>
       <div className="grid">
         {myths.map((m) => {
           const Icon = PLACES[m.id][2];
@@ -114,12 +121,14 @@ function Home({ myths, entries }) {
           );
         })}
       </div>
+      {saved.length > 0 && <><h2>Saved entries</h2><Cards entries={saved} /></>}
     </>
   );
 }
 
 function Entry({ entry, entries }) {
-  const related = entries.filter((e) => e !== entry && e.tags.some((t) => entry.tags.includes(t))).slice(0, 4);
+  const linked = entries.filter((e) => e.myth === entry.myth && entry.related?.includes(e.id));
+  const related = entries.filter((e) => e !== entry && !linked.includes(e) && e.tags.some((t) => entry.tags.includes(t))).slice(0, 4);
   const speak = () => {
     speechSynthesis.cancel();
     speechSynthesis.speak(new SpeechSynthesisUtterance(entry.pronunciation.replaceAll('-', ' ').toLowerCase()));
@@ -140,6 +149,7 @@ function Entry({ entry, entries }) {
               {'speechSynthesis' in window && <button onClick={speak}><Volume2 size={16} />Listen</button>}
             </p>
           )}
+          <SaveButton key={`${entry.myth}/${entry.id}`} id={`${entry.myth}/${entry.id}`} />
           <p className="lead">{entry.summary}</p>
           <p>{entry.description}</p>
           <p><b>Themes:</b> {entry.tags.join(', ')}</p>
@@ -148,6 +158,7 @@ function Entry({ entry, entries }) {
           <EditForm key={`${entry.myth}/${entry.id}`} entry={entry} />
         </div>
       </div>
+      {linked.length > 0 && <><h2>Connected</h2><Cards entries={linked} /></>}
       {related.length > 0 && <><h2>Shares a theme</h2><Cards entries={related} /></>}
     </article>
   );
@@ -180,10 +191,12 @@ function App() {
       const myths = (await get('index')).map((m) => ({ ...m, color: COLORS[m.id] }));
       const lists = await Promise.all(myths.map((m) => get(m.id)));
       const res = supabase ? await supabase.from('entries').select('myth, data') : {};
-      const entries = lists.flatMap((list, i) => list.map((e) => {
-        const saved = res.data?.find((r) => r.myth === myths[i].id && r.data.id === e.id)?.data;
-        return { ...e, ...saved, myth: myths[i].id, color: myths[i].color };
-      }));
+      const entries = lists.flatMap((list, i) => {
+        const mine = (res.data ?? []).filter((r) => r.myth === myths[i].id).map((r) => r.data);
+        const added = mine.filter((d) => !list.some((e) => e.id === d.id));
+        return [...list.map((e) => ({ ...e, ...mine.find((d) => d.id === e.id) })), ...added]
+          .map((e) => ({ ...e, myth: myths[i].id, color: myths[i].color }));
+      });
       setData({ myths, entries });
     };
     load().catch(() => setError(true));
@@ -195,6 +208,8 @@ function App() {
     const myth = data.myths.find((m) => m.id === a);
     const entry = data.entries.find((e) => e.myth === a && e.id === b);
     if (page === 'explore') view = <><h1>Explore</h1><p>Search all collections or pick a category.</p><Filterable searchable entries={data.entries} /></>;
+    else if (page === 'compare') view = <Compare entries={data.entries} />;
+    else if (page === 'add') view = <AddEntry myths={data.myths} />;
     else if (page === 'review') view = <Review entries={data.entries} />;
     else if (page === 'myth' && myth) view = <><a className="button" href="#/"><ArrowLeft size={16} />Back</a><h1>{myth.name}</h1><p>{myth.overview}</p><Filterable key={myth.id} entries={data.entries.filter((e) => e.myth === myth.id)} /></>;
     else if (page === 'entry' && entry) view = <Entry entry={entry} entries={data.entries} />;
@@ -206,7 +221,7 @@ function App() {
       <header>
         <a className="brand" href="#/"><Logo />Myth Understood</a>
         <nav>
-          {[['', 'Home', House], ['explore', 'Explore', Compass], ['review', 'Review', CheckCheck], ['about', 'About', Info]].map(([to, label, Icon]) => (
+          {[['', 'Home', House], ['explore', 'Explore', Compass], ['compare', 'Compare', Columns2], ['add', 'Add', CirclePlus], ['review', 'Review', CheckCheck], ['about', 'About', Info]].map(([to, label, Icon]) => (
             <a key={label} href={`#/${to}`} aria-current={page === to ? 'page' : undefined}><Icon size={20} aria-hidden="true" />{label}</a>
           ))}
         </nav>
