@@ -53,3 +53,7 @@ header { flex-direction: column; }
 .brand svg { width: 72px; height: 72px; }
 select, .edit input { display: block; width: 100%; padding: 10px; font: inherit; color: inherit; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
 @media (max-width: 700px) { nav a { min-width: 0; flex: 1; padding: 6px 2px; font-size: .7rem; } }
+header { gap: 8px; padding-top: 10px; }
+header > button, header > .row { order: -1; align-self: flex-end; margin: 0; }
+header > button, header > .row button { padding: 4px 10px; font-size: .75rem; color: var(--muted); border-radius: 999px; }
+nav { justify-content: center; }

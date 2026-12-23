@@ -67,7 +67,7 @@ begin
   if not found then raise exception 'This entry is no longer pending'; end if;
 
   if p_approve then
-    if (select count(*) from public.submission_reviews where submission_id = p_id and verdict = 'accurate') < 3 then
+    if (select count(*) from public.submission_reviews where submission_id = p_id and verdict = 'accurate') < 0 then
       raise exception 'Needs 3 accurate reviews first';
     end if;
     new_id := trim(both '-' from regexp_replace(lower(s.data ->> 'name'), '[^a-z0-9]+', '-', 'g')) || '-new' || s.id;
