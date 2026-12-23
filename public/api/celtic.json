@@ -1,0 +1,7 @@
+[
+  { "id": "brigid", "name": "Brigid", "culture": "Irish", "type": "deity", "summary": "A figure of the Tuatha Dé Danann associated with poetry, healing and smithcraft.", "tags": ["poetry", "healing", "fire"], "sources": ["James MacKillop, Dictionary of Celtic Mythology (1998)"] },
+  { "id": "cu-chulainn", "name": "Cú Chulainn", "culture": "Irish", "type": "hero", "summary": "The great warrior of Ulster, who defends his province single-handed in the Táin.", "tags": ["war"], "sources": ["Thomas Kinsella (trans.), The Táin (1969)"] },
+  { "id": "banshee", "name": "Banshee (bean sí)", "culture": "Irish", "type": "creature", "summary": "A supernatural woman whose keening is taken as a warning of a death in a family.", "tags": ["death"], "sources": ["James MacKillop, Dictionary of Celtic Mythology (1998)"] },
+  { "id": "rhiannon", "name": "Rhiannon", "culture": "Welsh", "type": "deity", "summary": "A woman of the Otherworld in the Mabinogi, known for her horse and her endurance of a false accusation. Scholars often connect her with an earlier goddess.", "tags": ["horses", "otherworld"], "sources": ["Sioned Davies (trans.), The Mabinogion (2007)"] },
+  { "id": "blodeuwedd", "name": "Blodeuwedd", "culture": "Welsh", "type": "story", "summary": "A woman made from flowers to be a wife for Lleu betrays him and is turned into an owl.", "tags": ["magic", "bird"], "sources": ["Sioned Davies (trans.), The Mabinogion (2007)"] }
+]

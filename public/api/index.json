@@ -1,0 +1,7 @@
+[
+  { "id": "egyptian", "name": "Egyptian", "region": "Egypt", "overview": "Traditions of ancient Egypt, concerned with the sun's daily journey, kingship, order and the afterlife." },
+  { "id": "aztec", "name": "Aztec", "region": "Central Mexico", "overview": "Traditions of the Nahuatl-speaking Mexica and their neighbors, including cycles of creation and destruction." },
+  { "id": "celtic", "name": "Celtic", "region": "Ireland and Wales", "overview": "A family of related traditions rather than one mythology. These entries are Irish or Welsh and are labeled as such." },
+  { "id": "hindu", "name": "Hindu", "region": "South Asia", "overview": "Sacred narratives of a living religion, told in many forms across texts, regions and communities." },
+  { "id": "yoruba", "name": "Yoruba", "region": "West Africa", "overview": "Living traditions of the Yoruba people and their diaspora, including the Orisha." }
+]

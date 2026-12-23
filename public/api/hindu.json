@@ -1,0 +1,7 @@
+[
+  { "id": "ganesha", "name": "Ganesha", "culture": "Hindu", "type": "deity", "summary": "The elephant-headed deity revered as the remover of obstacles and honored at new beginnings.", "tags": ["wisdom", "beginnings"], "sources": ["Wendy Doniger, Hindu Myths (1975)"] },
+  { "id": "saraswati", "name": "Saraswati", "culture": "Hindu", "type": "deity", "summary": "Goddess of knowledge, speech, music and the arts.", "tags": ["wisdom", "music", "water"], "sources": ["David Kinsley, Hindu Goddesses (1986)"] },
+  { "id": "garuda", "name": "Garuda", "culture": "Hindu", "type": "creature", "summary": "A mighty divine bird who serves as the mount of Vishnu and is an enemy of serpents.", "tags": ["bird", "sky"], "sources": ["Wendy Doniger, Hindu Myths (1975)"] },
+  { "id": "hanuman", "name": "Hanuman", "culture": "Hindu", "type": "hero", "summary": "Revered for strength and devotion to Rama, he leaps to Lanka to find Sita in the Ramayana. Widely worshipped as a deity.", "tags": ["devotion", "strength"], "sources": ["Valmiki, Ramayana, Sundara Kanda"] },
+  { "id": "churning-of-the-ocean", "name": "Churning of the Ocean", "culture": "Hindu", "type": "story", "summary": "Devas and asuras churn the cosmic ocean to obtain the nectar of immortality, and Shiva swallows the poison that emerges.", "tags": ["creation", "water"], "sources": ["Wendy Doniger, Hindu Myths (1975)"] }
+]

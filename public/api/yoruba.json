@@ -1,0 +1,7 @@
+[
+  { "id": "olodumare", "name": "Olodumare", "culture": "Yoruba", "type": "deity", "summary": "The Supreme Being, source of existence, above the Orisha.", "tags": ["creation", "sky"], "sources": ["E. Bolaji Idowu, Olodumare: God in Yoruba Belief (1962)"] },
+  { "id": "ogun", "name": "Ogun", "culture": "Yoruba", "type": "deity", "summary": "Orisha of iron, toolmaking and war, honored by those who work with metal.", "tags": ["iron", "war"], "sources": ["William Bascom, The Yoruba of Southwestern Nigeria (1969)"] },
+  { "id": "oshun", "name": "Oshun", "culture": "Yoruba", "type": "deity", "summary": "Orisha of the Osun River, associated with love, fertility and healing.", "tags": ["water", "love", "healing"], "sources": ["William Bascom, The Yoruba of Southwestern Nigeria (1969)"] },
+  { "id": "shango", "name": "Shango", "culture": "Yoruba", "type": "deity", "summary": "Orisha of thunder and lightning, traditionally also remembered as a king of Oyo.", "tags": ["thunder", "kingship"], "sources": ["William Bascom, The Yoruba of Southwestern Nigeria (1969)"] },
+  { "id": "creation-of-land", "name": "The Creation of Land", "culture": "Yoruba", "type": "story", "summary": "Earth is spread over the primeval waters and a bird scatters it to form land at Ile-Ife. Tellings differ on whether Obatala or Oduduwa does the work.", "tags": ["creation", "water", "bird"], "sources": ["Harold Courlander, Tales of Yoruba Gods and Heroes (1973)"] }
+]

@@ -1,0 +1,7 @@
+[
+  { "id": "ra", "name": "Ra", "culture": "Egyptian", "type": "deity", "summary": "The sun god, who crosses the sky by boat and passes through the underworld each night before rising again.", "tags": ["sun", "creation"], "sources": ["Richard H. Wilkinson, The Complete Gods and Goddesses of Ancient Egypt (2003)"] },
+  { "id": "isis", "name": "Isis", "culture": "Egyptian", "type": "deity", "summary": "A goddess of magic and protection who searches for her husband Osiris and guards their son Horus.", "tags": ["magic", "motherhood"], "sources": ["Geraldine Pinch, Egyptian Mythology (2002)"] },
+  { "id": "anubis", "name": "Anubis", "culture": "Egyptian", "type": "deity", "summary": "A jackal-headed god of embalming who attends the dead and the weighing of the heart.", "tags": ["death", "afterlife"], "sources": ["Richard H. Wilkinson, The Complete Gods and Goddesses of Ancient Egypt (2003)"] },
+  { "id": "ammit", "name": "Ammit", "culture": "Egyptian", "type": "creature", "summary": "Part crocodile, lion and hippopotamus, she devours hearts that fail the judgment of the dead.", "tags": ["death", "afterlife"], "sources": ["Geraldine Pinch, Egyptian Mythology (2002)"] },
+  { "id": "osiris-myth", "name": "The Death of Osiris", "culture": "Egyptian", "type": "story", "summary": "Osiris is killed by his brother Seth, restored through the efforts of Isis, and becomes ruler of the dead.", "tags": ["death", "kingship"], "sources": ["Geraldine Pinch, Egyptian Mythology (2002)"] }
+]
