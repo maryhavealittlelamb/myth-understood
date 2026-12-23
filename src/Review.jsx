@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Check, TriangleAlert, ThumbsUp, Trash2 } from 'lucide-react';
 import { supabase, useUserId } from './Account.jsx';
+import Reports from './Reports.jsx';
 
 function Proposal({ item, entry, isNew, userId, isModerator, reload }) {
   const [comment, setComment] = useState('');
@@ -91,6 +92,7 @@ export default function Review({ entries }) {
       {error && <p>{error}</p>}
       {items?.length === 0 && added.length === 0 && <p>Nothing is waiting.</p>}
       {added.map((item) => <Proposal key={`new-${item.id}`} isNew item={item} userId={userId} isModerator={isModerator} reload={load} />)}
+      {isModerator && <Reports entries={entries} />}
       {items?.map((item) => (
         <Proposal key={item.id} item={item} userId={userId} isModerator={isModerator} reload={load}
           entry={entries.find((e) => e.myth === item.myth && e.id === item.entry_id)} />

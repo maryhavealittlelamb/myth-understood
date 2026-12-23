@@ -7,6 +7,7 @@ import '@fontsource/work-sans/600.css';
 import './style.css';
 import Account, { supabase } from './Account.jsx';
 import EditForm from './EditForm.jsx';
+import ReportButton from './ReportButton.jsx';
 import Review from './Review.jsx';
 import AddEntry from './AddEntry.jsx';
 import Compare from './Compare.jsx';
@@ -156,6 +157,7 @@ function Entry({ entry, entries }) {
           <h3>Sources</h3>
           <ul>{entry.sources.map((s) => <li key={s}>{s}</li>)}</ul>
           <EditForm key={`${entry.myth}/${entry.id}`} entry={entry} />
+          <ReportButton key={`report-${entry.myth}/${entry.id}`} entry={entry} />
         </div>
       </div>
       {linked.length > 0 && <><h2>Connected</h2><Cards entries={linked} /></>}
@@ -173,6 +175,15 @@ function About() {
       <p>Stories change between communities and tellers, so an entry is one introduction and not the official version. Several of these traditions are living religions.</p>
       <h2>Pronunciation</h2>
       <p>The spellings are approximate English guides. The Listen button uses your device's voice, which may get names wrong.</p>
+      <h2>Community guidelines</h2>
+      <ul>
+        <li>Respect living religions and the people who practise them.</li>
+        <li>Cite a source you have checked, and write in your own words.</li>
+        <li>Say when tellings differ instead of declaring one correct.</li>
+        <li>Upload or suggest nothing hateful, sexual or misleading.</li>
+        <li>Disagree with the claim, not the person.</li>
+      </ul>
+      <p>Use the Report button on an entry to flag a problem. Moderators may reject edits that break these rules.</p>
       <h2>Contribute</h2>
       <p>Sign in to suggest an edit with a source. Others review it before a moderator publishes it.</p>
       <h2>Open data</h2>
